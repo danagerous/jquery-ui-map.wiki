@@ -14,7 +14,7 @@ It is also very flexible, highly customizable, lightweight (3.2kB or 3.9kB for t
 
 ## jQuery mobile demo ##
 
-  * [jQuery Mobile example](http://jquery-ui-map.googlecode.com/svn/trunk/demos/jquery-google-maps-mobile.html)
+  * [jQuery Mobile example](http://danagerous.github.io/jquery-ui-map/demos/jquery-google-maps-mobile.html)
 
 ## Demo ##
   * [Benchmark](http://jquery-ui-map.googlecode.com/svn/trunk/demos/benchmark.html)
