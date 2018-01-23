@@ -4,7 +4,7 @@ The Google Map version 3 plugin for jQuery and jQM takes away some of the head a
 
 It is also very flexible, highly customizable, lightweight (3.2kB or 3.9kB for the full) and works out of the box with jQuery mobile. But one of its best features (atleast for SEO people) is that you can populate a map from microformats, RDFa or microdata on your site, which can be used as a fallback when a user doesn't have javascript enabled.
 
-[Download the plugin with examples](http://code.google.com/p/jquery-ui-map/downloads/list) or [get the minified file here](Download.md)
+[Download the plugin with examples](http://code.google.com/p/jquery-ui-map/downloads/list) or [get the minified file here](https://github.com/danagerous/jquery-ui-map/wiki/Download)
 
 ## Donate ##
 
