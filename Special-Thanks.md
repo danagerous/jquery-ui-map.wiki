@@ -1,5 +1,3 @@
-#Special thanks to
-
 # Special thanks to #
 
 ## Shane Knee ##
