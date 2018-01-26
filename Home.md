@@ -10,7 +10,7 @@ It is also very flexible, highly customizable, lightweight (3.2kB or 3.9kB for t
 
 <a href='https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=johansalllarsson%40gmail%2ecom&lc=SE&item_name=jquery%2dui%2dmap&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted'><img src='https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif' /></a>
 
-[Entities which have donated](SpecialThanksTo.md)
+[Entities which have donated](https://github.com/danagerous/jquery-ui-map/wiki/Special-Thanks)
 
 ## jQuery mobile demo ##
 
